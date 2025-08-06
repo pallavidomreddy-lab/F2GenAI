@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <reportName>My Project Report</reportName>
+        <reportHeadline>Test Results</reportHeadline>
+        <theme>dark</theme>
+        <encoding>utf-8</encoding>
+        <protocol>HTTPS</protocol>
+        <documentTitle>Test Report</documentTitle>
+        <enableTimeline>true</enableTimeline>
+    </configuration>
+</extentreports>
